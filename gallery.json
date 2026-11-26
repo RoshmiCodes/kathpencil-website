@@ -117,8 +117,14 @@
   },
   {
     "src": "assets/exhsold.jpeg",
-    "alt": "Sold Words",
+    "alt": "Sold Works",
     "title": "Students who got their works sold",
     "artist":"At Annual Exhibition 2026"
+  },
+  {
+    "src": "assets/waterpen.jpeg",
+    "alt": "Pen and Water Color",
+    "title": "Pen Drawing and Water Color",
+    "artist":"By students"
   }
 ]
