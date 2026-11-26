@@ -106,7 +106,7 @@
   {
     "src": "assets/judge5.jpeg",
     "alt": "Judges",
-    "title": "Our respected ma'am as a judge at Festhoma",
+    "title": "Our respected ma'am as a judges at Festhoma",
     "artist":"Annual Fest of St. Thomas School"
   },
   {
@@ -114,5 +114,11 @@
     "alt": "Judges",
     "title": "Our respected ma'am as a judge at Festhoma",
     "artist":"Annual Fest of St. Thomas School"
+  },
+  {
+    "src": "assets/exhsold.jpeg",
+    "alt": "Sold Words",
+    "title": "Students who got their works sold",
+    "artist":"At Annual Exhibition 2026"
   }
 ]
