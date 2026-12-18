@@ -124,5 +124,23 @@
     "alt": "Pen and Water Color",
     "title": "Pen Drawing and Water Color",
     "artist":"By students"
+  },
+  {
+    "src": "assets/watercolor.jpeg",
+    "alt": "Water Color",
+    "title": "Water Color",
+    "artist":"By students"
+  },
+  {
+    "src": "assets/mixed.jpeg",
+    "alt": "Still Life (pencil, pen, colour)",
+    "title": "Still Life",
+    "artist":"By students"
+  },
+  {
+    "src": "assets/tiger.jpeg",
+    "alt": "Acrylic",
+    "title": "Acrylic",
+    "artist":"By students"
   }
 ]
